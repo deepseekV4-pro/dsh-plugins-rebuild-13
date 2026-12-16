@@ -1,0 +1,34 @@
+# dsh-subagent-board bundle patch.
+#
+# 一行 loader 同时提供 Host / Client 两个半区：
+#   - Host 半区（lib/index.js）在宿主 webServer 上注册只读端点
+#     GET /dsh-subagent-board?sessionId=<父会话>，枚举子代理树并读取各自会话日志；
+#   - 浏览器半区（lib/client.js）由 dsh.client 扫描 + exports["./client"] 自动注入，
+#     在 shell.overlay 左上角渲染一块可收起的发言板。
+#
+# 下面的配置项含义见 lib/index.js 顶部与规格书。
+- insert:
+    - id: dsh-subagent-board
+      name: '@dsh-local/dsh-subagent-board'
+      config:
+        # 挂载路径；与其它插件重复会被 webServer 拒绝。
+        routePath: /dsh-subagent-board
+        # 每个子代理最多带回多少条发言（取最新尾部）。
+        maxMessagesPerChild: 40
+        # 单条发言最长字符数，超出截断并标注。
+        maxCharsPerMessage: 4000
+        # 最多列出多少个子代理。
+        maxChildren: 50
+        # 是否显示推理（reasoning）过程。
+        includeReasoning: true
+        # 是否显示父代理发过去的提示词。
+        includePrompts: true
+        # 默认关：子代理的 user/message 有三类，只有 source.kind === 'user'
+        # 是真的发过去的提示词，system-prompt 快照与 skill-catalog 是宿主注入
+        # 的上下文。默认只显示前者，否则「问」比「说」还长，真正的提问被淹没。
+        # 想看全部注入上下文就改成 true（会以「境」标记单独列出）。
+        includeContextPrompts: false
+        # 并发读取子会话的上限。
+        readConcurrency: 8
+        # 结果缓存毫秒数（轮询间隔量级）；设 0 关闭缓存。
+        cacheMs: 2000

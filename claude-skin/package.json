@@ -1,0 +1,29 @@
+{
+  "name": "@dsh-local/dsh-claude-skin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Claude 暖色皮肤：theme.overrideTokens 叠一层暖灰 + 珊瑚橙 token，浏览器标题加 ✻ 星标，左下角一枚静态 ✻ 点缀",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ]
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "license": "MIT"
+}

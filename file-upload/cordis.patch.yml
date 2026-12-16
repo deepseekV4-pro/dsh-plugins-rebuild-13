@@ -1,0 +1,10 @@
+# 本地新增：/file 上传插件（dsh-file-upload）。
+#
+# 一行 loader 同时提供 Host / Client 两个半区：
+#   - Host 半区（lib/index.js）：注册 /file 命令、/dsh-file-upload 路由和
+#     session_files 工具；文件落在 /tmp/dsh-file-uploads/<会话ID>/。
+#   - Client 半区（lib/client.js）：由 dsh.client 扫描自动注入，在
+#     conversation.chat.commandview 的 key='file' 处渲染上传卡片。
+- insert:
+    - id: dsh-file-upload
+      name: '@dsh-local/dsh-file-upload'

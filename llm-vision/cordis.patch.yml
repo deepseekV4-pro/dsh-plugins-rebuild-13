@@ -1,0 +1,15 @@
+- insert:
+    - id: llm-vision
+      name: '@dsh-local/dsh-llm-vision'
+      config:
+        enabled: true
+        # 选择器里显示的名字。
+        displayName: 视觉模型
+        description: 只列出支持图像输入的模型（可挂图）
+        # 上游 provider（阿里云 Token Plan 系列；缺省时自动在候选里找已注册的）。
+        upstreamProvider: qwen-token-plan
+        # 留空 = 凡上游声明支持 image 的都收，上游更新自动跟随。
+        extraModelIds: []
+        # 上游若把某个模型错误地声明成支持图像，在这里排除。
+        excludeModelIds: []
+        debug: false

@@ -1,0 +1,20 @@
+- insert:
+    - id: tool-imagegen
+      name: '@dsh-local/dsh-tool-imagegen'
+      config:
+        enabled: true
+        # 后端模型。本 key 目录里另有 wan2.7-image-pro（质量更高、更慢更贵）。
+        model: wan2.7-image
+        # 华北 2（北京）Token Plan 专属域名，与 ALIYUN_TOKEN_PLAN_KEY 同地域。
+        baseURL: https://token-plan.cn-beijing.maas.aliyuncs.com
+        # 凭据来源：先用凭据服务/环境变量，最后兜底读 $DSH_HOME/.credentials.yaml。
+        apiKeyEnv: ALIYUN_TOKEN_PLAN_KEY
+        # 单次生成最多等 3 分钟（实测约 15-20s 出图）。
+        pollTimeoutMs: 180000
+        pollIntervalMs: 3000
+        # 单张图字节上限。
+        maxImageBytes: 12582912
+        # 提示词智能改写：短提示词效果更好，代价是多 3-4 秒。
+        promptExtend: true
+        # 不加水印。
+        watermark: false

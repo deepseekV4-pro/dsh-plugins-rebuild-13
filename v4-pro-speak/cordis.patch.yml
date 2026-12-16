@@ -1,0 +1,12 @@
+- insert:
+    - id: dsh-v4-pro-speak
+      name: '@dsh-local/dsh-v4-pro-speak'
+      config:
+        enabled: true
+        provider: deepseek-official
+        model: deepseek-v4-pro
+        reasoningEffort: high
+        maxTokens: 8192
+        maxThinkingChars: 2000
+        maxSpeechChars: 4000
+        timeoutMs: 180000

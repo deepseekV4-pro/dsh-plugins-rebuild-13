@@ -1,0 +1,29 @@
+{
+  "name": "@dsh-local/dsh-draw-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "画图 App：会话里浮动的「🎨 画图」按钮打开画布窗口，7 种画笔 + 带缩略图的笔画历史（撤销/重做/跳步）+ 导出 PNG",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ]
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "license": "MIT"
+}

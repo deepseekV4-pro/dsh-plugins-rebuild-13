@@ -1,0 +1,6 @@
+# dsh-desktop-pet bundle patch：把橘猫桌宠的宿主 row 插进 web composition。
+# 宿主半区是空操作（lib/index.js 只有空的 apply），桌宠全部逻辑在客户端：
+# 客户端半区由 package.json 的 dsh.client 扫描自动注入，挂在 /plugins/<row id>/client.js。
+- insert:
+    - id: dsh-desktop-pet
+      name: '@dsh-local/dsh-desktop-pet'

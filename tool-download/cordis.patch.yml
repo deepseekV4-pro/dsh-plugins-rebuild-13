@@ -1,0 +1,8 @@
+- insert:
+    - id: tool-download
+      name: '@dsh-local/dsh-tool-download'
+      config:
+        enableDownload: true
+        enableBase64: true
+        maxBytes: 8388608
+        maxBase64Bytes: 8388608

@@ -1,0 +1,14 @@
+# 关掉 base 自带的浅校验 fetch provider（id "http"），换上带 SSRF 防护的版本。
+# 两个 provider 同时存在时 web 服务会报 WEB_PROVIDER_AMBIGUOUS，所以必须二选一。
+- id: web-fetch-http
+  disabled: true
+- insert:
+    - id: web-fetch-guarded
+      name: '@dsh-local/dsh-web-fetch-guarded'
+      config:
+        maxBytes: 5242880
+        timeoutMs: 20000
+        attemptTimeoutMs: 3000
+        maxRedirects: 3
+        allowedPorts: [80, 443]
+        allowHttp: false

@@ -1,0 +1,29 @@
+{
+  "name": "@dsh-local/dsh-clawd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Clawd 小生物：输入框工具栏的 Clawd 按钮（点击弹气泡）+ 顶边戴帽子来回巡逻的 Clawd",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ]
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "license": "MIT"
+}

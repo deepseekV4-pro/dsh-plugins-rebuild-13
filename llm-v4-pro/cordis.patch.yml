@@ -1,0 +1,14 @@
+- insert:
+    - id: llm-v4-pro
+      name: '@dsh-local/dsh-llm-v4-pro'
+      config:
+        enabled: true
+        displayName: DeepSeek-V4-Pro
+        description: DeepSeek V4-Pro 独立路由（纯文本、强推理）
+        # 上游 resolveModel 拿不到时的兜底上下文窗口。
+        fallbackContextWindow: 1000000
+        # null = 跟随调用方（默认，不干预）。
+        # 设为 high 或 max 可把这条路由钉死成深推理入口。
+        forceReasoningEffort: null
+        # 打开后每条请求写一行日志。
+        debug: false

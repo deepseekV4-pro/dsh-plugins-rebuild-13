@@ -1,0 +1,11 @@
+- insert:
+    - id: dsh-fusion
+      name: '@dsh-local/dsh-fusion'
+      config:
+        enabled: true
+        upstreamProvider: deepseek-official
+        flashModel: deepseek-flash
+        proModel: deepseek-v4-pro
+        probeMinChars: 120
+        probeTimeoutMs: 4000
+        debug: false

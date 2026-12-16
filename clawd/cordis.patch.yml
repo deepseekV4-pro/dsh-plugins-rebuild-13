@@ -1,0 +1,6 @@
+# dsh-clawd bundle patch：把 Clawd 的宿主 row 插进 web composition。
+# 宿主半区是空操作（lib/index.js 只有空的 apply），Clawd 全部逻辑在客户端：
+# 客户端半区由 package.json 的 dsh.client 扫描自动注入，挂在 /plugins/<row id>/client.js。
+- insert:
+    - id: dsh-clawd
+      name: '@dsh-local/dsh-clawd'

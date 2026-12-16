@@ -1,0 +1,5 @@
+# dsh-draw-app bundle patch：把画图 App 的宿主 row 插进 web composition。
+# 宿主半区是空操作，全部逻辑在客户端；客户端半区由 package.json 的 dsh.client 扫描自动注入。
+- insert:
+    - id: dsh-draw-app
+      name: '@dsh-local/dsh-draw-app'
