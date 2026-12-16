@@ -6,4 +6,5 @@
  *
  * @returns {void}
  */
+export const name = 'dsh-draw-app'
 export function apply() {}

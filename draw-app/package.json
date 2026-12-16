@@ -1,6 +1,6 @@
 {
   "name": "@dsh-local/dsh-draw-app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "画图 App：会话里浮动的「🎨 画图」按钮打开画布窗口，7 种画笔 + 带缩略图的笔画历史（撤销/重做/跳步）+ 导出 PNG",
   "type": "module",

@@ -1,6 +1,6 @@
 {
   "name": "@dsh-local/dsh-claude-skin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Claude 暖色皮肤：theme.overrideTokens 叠一层暖灰 + 珊瑚橙 token，浏览器标题加 ✻ 星标，左下角一枚静态 ✻ 点缀",
   "type": "module",

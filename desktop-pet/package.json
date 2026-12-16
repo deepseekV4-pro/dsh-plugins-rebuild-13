@@ -1,6 +1,6 @@
 {
   "name": "@dsh-local/dsh-desktop-pet",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "角落橘猫桌宠：左下角（避开右下角的鲸鱼），呼吸/眨眼/摇尾巴，可拖动、点一下跳一下并弹气泡，定时自言自语",
   "type": "module",

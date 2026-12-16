@@ -1,6 +1,6 @@
 {
   "name": "@dsh-local/dsh-clawd",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Clawd 小生物：输入框工具栏的 Clawd 按钮（点击弹气泡）+ 顶边戴帽子来回巡逻的 Clawd",
   "type": "module",

@@ -23,7 +23,7 @@
 **方式一：在线安装（GitHub 仓库或 Release 直链）**
 
 - 仓库：`https://github.com/deepseekV4-pro/dsh-plugins-rebuild-13`
-- Release 直链：`https://github.com/deepseekV4-pro/dsh-plugins-rebuild-13/releases/download/v1.0.0/dsh-plugins-rebuild-13.tar.gz`
+- Release 直链：`https://github.com/deepseekV4-pro/dsh-plugins-rebuild-13/releases/download/v1.0.1/dsh-plugins-rebuild-13.tar.gz`
 - App → 底部「插件」→「插件管理」→「安装插件」→「在线安装」→ 填上面任意一个链接
 - App 会先做静态预览 → 你确认后安装 → 到「待审阅」状态 → 在插件列表中点它 **确认启用** → 重启 Web
 
